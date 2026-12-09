@@ -1,12 +1,10 @@
+import './utils/load-env';
 import express from 'express';
 import cors from 'cors';
 import helmet from 'helmet';
 import cookieParser from 'cookie-parser';
 import rateLimit from 'express-rate-limit';
-import dotenv from 'dotenv';
 import authRoutes from './routes/auth.routes';
-
-dotenv.config();
 
 const app = express();
 const PORT = process.env.PORT || 5000;
