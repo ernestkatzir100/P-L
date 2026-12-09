@@ -1,0 +1,6 @@
+# Local environment files. Production values come from Railway.
+.env
+.env.local
+.env.development
+.env.production
+.env.test
